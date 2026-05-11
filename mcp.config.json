@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "arrivia-travel-concierge": {
+      "command": "npx",
+      "args": ["tsx", "src/mcp/server.ts"],
+      "env": {
+        "NODE_ENV": "development"
+      }
+    }
+  }
+}

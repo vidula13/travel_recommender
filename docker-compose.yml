@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  arrivia-travel-concierge:
+    build: .
+    container_name: arrivia-travel-concierge
+    environment:
+      - NODE_ENV=production
+    # Mount for local development — changes reflect without rebuild
+    volumes:
+      - .:/app
+      - /app/node_modules
+    command: npm run demo
+    
